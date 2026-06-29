@@ -1,0 +1,18 @@
+{
+  "name": "node.js_crash_course",
+  "version": "1.0.0",
+  "description": "Node Crash Course",
+  "license": "ISC",
+  "author": "Joon Kwon",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "uuid": "^14.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
